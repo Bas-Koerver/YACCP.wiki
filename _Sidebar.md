@@ -1,1 +1,3 @@
-[Home](Home)
+[[Home|Home]]
+[[Installation|Installation]]
+[[Instructions|Instructions]]
