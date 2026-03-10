@@ -1,6 +1,6 @@
 # Requirements
-[CMake](https://cmake.org/) 3.23 - 3.27
-If you want to avoid building dependencies yourself: [vcpkg](https://learn.microsoft.com/en-us/vcpkg/get_started/overview)
+* [CMake](https://cmake.org/) 3.23 - 3.27
+* If you want to avoid building dependencies yourself: [vcpkg](https://learn.microsoft.com/en-us/vcpkg/get_started/overview)
 
 # Dependencies
 Versions requirements are visible in the CMakeLists.txt
